@@ -1,0 +1,688 @@
+{
+  "meta": [
+    {
+      "code": "USD",
+      "name": "US Dollar",
+      "sign": "$",
+      "format": "{sign} {value}",
+      "popular": true,
+      "abbreviation": null
+    },
+    {
+      "code": "EUR",
+      "name": "Euro",
+      "sign": "€",
+      "format": "{sign} {value}",
+      "popular": true,
+      "abbreviation": null
+    },
+    {
+      "code": "AED",
+      "name": "United Arab Emirates Dirham",
+      "sign": "د.إ",
+      "format": "{sign} {value}",
+      "popular": false,
+      "abbreviation": null
+    },
+    {
+      "code": "ALL",
+      "name": "Albanian Lek",
+      "sign": "L",
+      "format": "{value} {sign}",
+      "popular": false,
+      "abbreviation": null
+    },
+    {
+      "code": "AMD",
+      "name": "Armenian Dram",
+      "sign": "֏",
+      "format": "{value} {sign}",
+      "popular": false,
+      "abbreviation": {
+        "divider": 1000,
+        "fraction_digits": 0,
+        "suffix": "K"
+      }
+    },
+    {
+      "code": "ARS",
+      "name": "Argentine Peso",
+      "sign": "$",
+      "format": "{sign} {value}",
+      "popular": false,
+      "abbreviation": null
+    },
+    {
+      "code": "AUD",
+      "name": "Australian Dollar",
+      "sign": "$",
+      "format": "{sign} {value}",
+      "popular": false,
+      "abbreviation": null
+    },
+    {
+      "code": "AZN",
+      "name": "Azerbaijani Manat",
+      "sign": "₼",
+      "format": "{value} {sign}",
+      "popular": false,
+      "abbreviation": null
+    },
+    {
+      "code": "BAM",
+      "name": "Bosnia-Herzegovina Convertible Mark",
+      "sign": "KM",
+      "format": "{value} {sign}",
+      "popular": false,
+      "abbreviation": null
+    },
+    {
+      "code": "BDT",
+      "name": "Bangladeshi Taka",
+      "sign": "৳",
+      "format": "{sign} {value}",
+      "popular": false,
+      "abbreviation": null
+    },
+    {
+      "code": "BGN",
+      "name": "Bulgarian Lev",
+      "sign": "лв",
+      "format": "{value} {sign}",
+      "popular": false,
+      "abbreviation": null
+    },
+    {
+      "code": "BHD",
+      "name": "Bahraini Dinar",
+      "sign": "د.ب",
+      "format": "{value} {sign}",
+      "popular": false,
+      "abbreviation": null
+    },
+    {
+      "code": "BRL",
+      "name": "Brazilian Real",
+      "sign": "R$",
+      "format": "{sign} {value}",
+      "popular": false,
+      "abbreviation": null
+    },
+    {
+      "code": "BYN",
+      "name": "Belarusian Ruble",
+      "sign": "Br",
+      "format": "{value} {sign}",
+      "popular": false,
+      "abbreviation": null
+    },
+    {
+      "code": "CAD",
+      "name": "Canadian Dollar",
+      "sign": "$",
+      "format": "{sign} {value}",
+      "popular": false,
+      "abbreviation": null
+    },
+    {
+      "code": "CHF",
+      "name": "Swiss Franc",
+      "sign": "CHF",
+      "format": "{sign} {value}",
+      "popular": false,
+      "abbreviation": null
+    },
+    {
+      "code": "CLP",
+      "name": "Chilean Peso",
+      "sign": "$",
+      "format": "{sign} {value}",
+      "popular": false,
+      "abbreviation": {
+        "divider": 1000,
+        "fraction_digits": 0,
+        "suffix": "K"
+      }
+    },
+    {
+      "code": "CNY",
+      "name": "Chinese Yuan",
+      "sign": "¥",
+      "format": "{sign} {value}",
+      "popular": false,
+      "abbreviation": null
+    },
+    {
+      "code": "COP",
+      "name": "Colombian Peso",
+      "sign": "$",
+      "format": "{sign} {value}",
+      "popular": false,
+      "abbreviation": {
+        "divider": 1000,
+        "fraction_digits": 0,
+        "suffix": "K"
+      }
+    },
+    {
+      "code": "CZK",
+      "name": "Czech Republic Koruna",
+      "sign": "Kč",
+      "format": "{value} {sign}",
+      "popular": false,
+      "abbreviation": null
+    },
+    {
+      "code": "DKK",
+      "name": "Danish Krone",
+      "sign": "kr",
+      "format": "{value} {sign}",
+      "popular": false,
+      "abbreviation": null
+    },
+    {
+      "code": "DZD",
+      "name": "Algerian Dinar",
+      "sign": "د.ج",
+      "format": "{value} {sign}",
+      "popular": false,
+      "abbreviation": null
+    },
+    {
+      "code": "EGP",
+      "name": "Egyptian Pound",
+      "sign": "E£",
+      "format": "{value} {sign}",
+      "popular": false,
+      "abbreviation": null
+    },
+    {
+      "code": "GBP",
+      "name": "British Pound",
+      "sign": "£",
+      "format": "{sign} {value}",
+      "popular": false,
+      "abbreviation": null
+    },
+    {
+      "code": "GEL",
+      "name": "Georgian Lari",
+      "sign": "₾",
+      "format": "{value} {sign}",
+      "popular": false,
+      "abbreviation": null
+    },
+    {
+      "code": "GHS",
+      "name": "Ghanaian Cedi",
+      "sign": "₵",
+      "format": "{value} {sign}",
+      "popular": false,
+      "abbreviation": null
+    },
+    {
+      "code": "HKD",
+      "name": "Hong Kong Dollar",
+      "sign": "$",
+      "format": "{sign} {value}",
+      "popular": false,
+      "abbreviation": null
+    },
+    {
+      "code": "HTG",
+      "name": "Haitian Gourde",
+      "sign": "G",
+      "format": "{value} {sign}",
+      "popular": false,
+      "abbreviation": null
+    },
+    {
+      "code": "HUF",
+      "name": "Hungarian Forint",
+      "sign": "Ft",
+      "format": "{value} {sign}",
+      "popular": false,
+      "abbreviation": null
+    },
+    {
+      "code": "IDR",
+      "name": "Indonesian Rupiah",
+      "sign": "Rp",
+      "format": "{sign} {value}",
+      "popular": false,
+      "abbreviation": {
+        "divider": 1000,
+        "fraction_digits": 0,
+        "suffix": "K"
+      }
+    },
+    {
+      "code": "ILS",
+      "name": "Israeli New Sheqel",
+      "sign": "₪",
+      "format": "{sign} {value}",
+      "popular": false,
+      "abbreviation": null
+    },
+    {
+      "code": "INR",
+      "name": "Indian Rupee",
+      "sign": "₹",
+      "format": "{sign} {value}",
+      "popular": false,
+      "abbreviation": null
+    },
+    {
+      "code": "IQD",
+      "name": "Iraqi Dinar",
+      "sign": "ع.د",
+      "format": "{value} {sign}",
+      "popular": false,
+      "abbreviation": {
+        "divider": 1000,
+        "fraction_digits": 0,
+        "suffix": "K"
+      }
+    },
+    {
+      "code": "IRR",
+      "name": "Iranian Rial",
+      "sign": "ریال",
+      "format": "{value} {sign}",
+      "popular": false,
+      "abbreviation": {
+        "divider": 1000,
+        "fraction_digits": 0,
+        "suffix": "K"
+      }
+    },
+    {
+      "code": "ISK",
+      "name": "Icelandic Króna",
+      "sign": "kr",
+      "format": "{value} {sign}",
+      "popular": false,
+      "abbreviation": null
+    },
+    {
+      "code": "JOD",
+      "name": "Jordanian Dinar",
+      "sign": "د.ا",
+      "format": "{value} {sign}",
+      "popular": false,
+      "abbreviation": null
+    },
+    {
+      "code": "JPY",
+      "name": "Japanese Yen",
+      "sign": "¥",
+      "format": "{sign} {value}",
+      "popular": false,
+      "abbreviation": null
+    },
+    {
+      "code": "KES",
+      "name": "Kenyan Shilling",
+      "sign": "Sh",
+      "format": "{value} {sign}",
+      "popular": false,
+      "abbreviation": null
+    },
+    {
+      "code": "KGS",
+      "name": "Kyrgystani Som",
+      "sign": "som",
+      "format": "{value} {sign}",
+      "popular": false,
+      "abbreviation": null
+    },
+    {
+      "code": "KRW",
+      "name": "South Korean Won",
+      "sign": "₩",
+      "format": "{sign} {value}",
+      "popular": false,
+      "abbreviation": {
+        "divider": 1000,
+        "fraction_digits": 0,
+        "suffix": "K"
+      }
+    },
+    {
+      "code": "KWD",
+      "name": "Kuwaiti Dinar",
+      "sign": "د.ك",
+      "format": "{value} {sign}",
+      "popular": false,
+      "abbreviation": null
+    },
+    {
+      "code": "KZT",
+      "name": "Kazakhstani Tenge",
+      "sign": "₸",
+      "format": "{value} {sign}",
+      "popular": false,
+      "abbreviation": {
+        "divider": 1000,
+        "fraction_digits": 0,
+        "suffix": "K"
+      }
+    },
+    {
+      "code": "LKR",
+      "name": "Sri Lankan Rupee",
+      "sign": "Rs",
+      "format": "{sign} {value}",
+      "popular": false,
+      "abbreviation": null
+    },
+    {
+      "code": "LYD",
+      "name": "Libyan Dinar",
+      "sign": "ل.د",
+      "format": "{value} {sign}",
+      "popular": false,
+      "abbreviation": null
+    },
+    {
+      "code": "MDL",
+      "name": "Moldovan Leu",
+      "sign": "lei",
+      "format": "{value} {sign}",
+      "popular": false,
+      "abbreviation": {
+        "divider": 1000,
+        "fraction_digits": 0,
+        "suffix": "K"
+      }
+    },
+    {
+      "code": "MNT",
+      "name": "Mongolian Tugrik",
+      "sign": "₮",
+      "format": "{sign} {value}",
+      "popular": false,
+      "abbreviation": {
+        "divider": 1000,
+        "fraction_digits": 0,
+        "suffix": "K"
+      }
+    },
+    {
+      "code": "MUR",
+      "name": "Mauritian Rupee",
+      "sign": "₨",
+      "format": "{sign} {value}",
+      "popular": false,
+      "abbreviation": null
+    },
+    {
+      "code": "MXN",
+      "name": "Mexican Peso",
+      "sign": "$",
+      "format": "{sign} {value}",
+      "popular": false,
+      "abbreviation": null
+    },
+    {
+      "code": "MYR",
+      "name": "Malaysian Ringgit",
+      "sign": "RM",
+      "format": "{sign} {value}",
+      "popular": false,
+      "abbreviation": null
+    },
+    {
+      "code": "MZN",
+      "name": "Mozambican Metical",
+      "sign": "MT",
+      "format": "{value} {sign}",
+      "popular": false,
+      "abbreviation": null
+    },
+    {
+      "code": "NGN",
+      "name": "Nigerian Naira",
+      "sign": "₦",
+      "format": "{sign} {value}",
+      "popular": false,
+      "abbreviation": {
+        "divider": 1000,
+        "fraction_digits": 0,
+        "suffix": "K"
+      }
+    },
+    {
+      "code": "NOK",
+      "name": "Norwegian Krone",
+      "sign": "kr",
+      "format": "{value} {sign}",
+      "popular": false,
+      "abbreviation": null
+    },
+    {
+      "code": "NPR",
+      "name": "Nepalese Rupee",
+      "sign": "₨",
+      "format": "{sign} {value}",
+      "popular": false,
+      "abbreviation": null
+    },
+    {
+      "code": "NZD",
+      "name": "New Zealand Dollar",
+      "sign": "$",
+      "format": "{sign} {value}",
+      "popular": false,
+      "abbreviation": null
+    },
+    {
+      "code": "OMR",
+      "name": "Omani Rial",
+      "sign": ".ر.ع",
+      "format": "{value} {sign}",
+      "popular": false,
+      "abbreviation": null
+    },
+    {
+      "code": "PEN",
+      "name": "Peruvian Nuevo Sol",
+      "sign": "S/",
+      "format": "{sign} {value}",
+      "popular": false,
+      "abbreviation": null
+    },
+    {
+      "code": "PHP",
+      "name": "Philippine Peso",
+      "sign": "₱",
+      "format": "{sign} {value}",
+      "popular": false,
+      "abbreviation": null
+    },
+    {
+      "code": "PKR",
+      "name": "Pakistani Rupee",
+      "sign": "₨",
+      "format": "{sign} {value}",
+      "popular": false,
+      "abbreviation": null
+    },
+    {
+      "code": "PLN",
+      "name": "Polish Zloty",
+      "sign": "zł",
+      "format": "{value} {sign}",
+      "popular": false,
+      "abbreviation": null
+    },
+    {
+      "code": "QAR",
+      "name": "Qatari Rial",
+      "sign": "ر.ق",
+      "format": "{value} {sign}",
+      "popular": false,
+      "abbreviation": null
+    },
+    {
+      "code": "RON",
+      "name": "Romanian Leu",
+      "sign": "lei",
+      "format": "{value} {sign}",
+      "popular": false,
+      "abbreviation": null
+    },
+    {
+      "code": "RSD",
+      "name": "Serbian Dinar",
+      "sign": "дин.",
+      "format": "{value} {sign}",
+      "popular": false,
+      "abbreviation": null
+    },
+    {
+      "code": "RUB",
+      "name": "Russian Ruble",
+      "sign": "₽",
+      "format": "{value} {sign}",
+      "popular": false,
+      "abbreviation": null
+    },
+    {
+      "code": "SAR",
+      "name": "Saudi Riyal",
+      "sign": "ر.س",
+      "format": "{value} {sign}",
+      "popular": false,
+      "abbreviation": null
+    },
+    {
+      "code": "SEK",
+      "name": "Swedish Krona",
+      "sign": "kr",
+      "format": "{value} {sign}",
+      "popular": false,
+      "abbreviation": null
+    },
+    {
+      "code": "SGD",
+      "name": "Singapore Dollar",
+      "sign": "S$",
+      "format": "{sign} {value}",
+      "popular": false,
+      "abbreviation": null
+    },
+    {
+      "code": "THB",
+      "name": "Thai Baht",
+      "sign": "฿",
+      "format": "{sign} {value}",
+      "popular": false,
+      "abbreviation": null
+    },
+    {
+      "code": "TJS",
+      "name": "Tajikistani Somoni",
+      "sign": "SM",
+      "format": "{value} {sign}",
+      "popular": false,
+      "abbreviation": null
+    },
+    {
+      "code": "TND",
+      "name": "Tunisian Dinar",
+      "sign": "د.ت",
+      "format": "{value} {sign}",
+      "popular": false,
+      "abbreviation": null
+    },
+    {
+      "code": "TRY",
+      "name": "Turkish Lira",
+      "sign": "₺",
+      "format": "{sign} {value}",
+      "popular": false,
+      "abbreviation": null
+    },
+    {
+      "code": "TWD",
+      "name": "New Taiwan Dollar",
+      "sign": "NT$",
+      "format": "{sign} {value}",
+      "popular": false,
+      "abbreviation": null
+    },
+    {
+      "code": "UAH",
+      "name": "Ukrainian Hryvnia",
+      "sign": "₴",
+      "format": "{value} {sign}",
+      "popular": false,
+      "abbreviation": null
+    },
+    {
+      "code": "UZS",
+      "name": "Uzbekistani Som",
+      "sign": "сум",
+      "format": "{value} {sign}",
+      "popular": false,
+      "abbreviation": {
+        "divider": 1000,
+        "fraction_digits": 0,
+        "suffix": "K"
+      }
+    },
+    {
+      "code": "VES",
+      "name": "Venezuelan Bolívar",
+      "sign": "Bs.",
+      "format": "{sign} {value}",
+      "popular": false,
+      "abbreviation": {
+        "divider": 1000,
+        "fraction_digits": 0,
+        "suffix": "K"
+      }
+    },
+    {
+      "code": "VND",
+      "name": "Vietnamese Dong",
+      "sign": "₫",
+      "format": "{value} {sign}",
+      "popular": false,
+      "abbreviation": {
+        "divider": 1000,
+        "fraction_digits": 0,
+        "suffix": "K"
+      }
+    },
+    {
+      "code": "XOF",
+      "name": "West African CFA Franc",
+      "sign": "Fr",
+      "format": "{value} {sign}",
+      "popular": false,
+      "abbreviation": {
+        "divider": 1000,
+        "fraction_digits": 0,
+        "suffix": "K"
+      }
+    },
+    {
+      "code": "ZAR",
+      "name": "South African Rand",
+      "sign": "R",
+      "format": "{sign} {value}",
+      "popular": false,
+      "abbreviation": null
+    },
+    {
+      "code": "ZMW",
+      "name": "Zambian Kwacha",
+      "sign": "ZK",
+      "format": "{value} {sign}",
+      "popular": false,
+      "abbreviation": null
+    }
+  ]
+}

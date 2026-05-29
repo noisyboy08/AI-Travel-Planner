@@ -1,0 +1,63 @@
+{
+  "version": 2,
+  "builds": [
+    {
+      "src": "backend.py",
+      "use": "@vercel/python"
+    },
+    {
+      "src": "*.html",
+      "use": "@vercel/static"
+    },
+    {
+      "src": "travelnextlvl.de/*.html",
+      "use": "@vercel/static"
+    },
+    {
+      "src": "cdn.prod.website-files.com/**/*",
+      "use": "@vercel/static"
+    },
+    {
+      "src": "cdn.jsdelivr.net/**/*",
+      "use": "@vercel/static"
+    },
+    {
+      "src": "cdnjs.cloudflare.com/**/*",
+      "use": "@vercel/static"
+    },
+    {
+      "src": "d3e54v103j8qbb.cloudfront.net/**/*",
+      "use": "@vercel/static"
+    },
+    {
+      "src": "unpkg.com/**/*",
+      "use": "@vercel/static"
+    },
+    {
+      "src": "static.memberstack.com/**/*",
+      "use": "@vercel/static"
+    },
+    {
+      "src": "emrldtp.com/**/*",
+      "use": "@vercel/static"
+    },
+    {
+      "src": "trpwdg.com/**/*",
+      "use": "@vercel/static"
+    }
+  ],
+  "routes": [
+    {
+      "src": "/api/(.*)",
+      "dest": "backend.py"
+    },
+    {
+      "src": "/trpwdg.com/content",
+      "dest": "backend.py"
+    },
+    {
+      "src": "/(.*)",
+      "dest": "/$1"
+    }
+  ]
+}
